@@ -32,14 +32,15 @@ type OptionKey = (typeof BOOKING_OPTIONS)[number]['key']
 export const widgetUrl = (serviceId: string) => `${PB_WIDGET}${serviceId}`
 
 // Lazy by default, so the widget loads only when scrolled near. /book#evaluation opens on the evaluation.
-export default function BookingWidget({ eager = false }: { eager?: boolean }) {
+// callOnly shows just the free call, with no tabs (used on /referral).
+export default function BookingWidget({ eager = false, callOnly = false }: { eager?: boolean; callOnly?: boolean }) {
   const [selected, setSelected] = useState<OptionKey>('call')
   const tabs = useRef<(HTMLButtonElement | null)[]>([])
   const id = useId()
 
   useEffect(() => {
-    if (window.location.hash === '#evaluation') setSelected('evaluation')
-  }, [])
+    if (!callOnly && window.location.hash === '#evaluation') setSelected('evaluation')
+  }, [callOnly])
 
   const current = BOOKING_OPTIONS.find((o) => o.key === selected) ?? BOOKING_OPTIONS[0]
 
@@ -52,6 +53,21 @@ export default function BookingWidget({ eager = false }: { eager?: boolean }) {
       e.key === 'Home' ? 0 : e.key === 'End' ? last : e.key === 'ArrowRight' ? (index === last ? 0 : index + 1) : index === 0 ? last : index - 1
     setSelected(BOOKING_OPTIONS[next].key)
     tabs.current[next]?.focus()
+  }
+
+  if (callOnly) {
+    const call = BOOKING_OPTIONS[0]
+    return (
+      <div className="border border-hairline bg-paper">
+        <iframe
+          src={widgetUrl(call.serviceId)}
+          title={call.title}
+          loading={eager ? 'eager' : 'lazy'}
+          className="block h-[860px] w-full"
+          allowFullScreen
+        />
+      </div>
+    )
   }
 
   return (
