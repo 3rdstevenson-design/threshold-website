@@ -12,7 +12,7 @@ export const metadata: Metadata = {
 
 const BODY_HTML = `<div style="max-width:820px;margin:0 auto;padding:48px 24px;font-family:Nunito Sans,Helvetica,Arial,sans-serif;color:#1a1a2e;line-height:1.6">
 <h1 style="font-family:Cormorant Garamond,Georgia,serif;font-size:2.4rem;color:#7002AB">Terms &amp; Conditions</h1>
-<p><strong>Effective date:</strong> November 15, 2026</p>
+<p>Effective date: November 15, 2026</p>
 <h2>1. Acceptance of Terms</h2>
 <p>These Terms &amp; Conditions ("Terms") govern your access to and use of thresholdhp.com (the "Site") and the services provided by Threshold Health &amp; Performance, operated by Dr. Lars Health Consulting Inc. ("Threshold," "we," "us," or "our"). By accessing the Site, communicating with us, or using our services, you agree to these Terms. If you do not agree, do not use the Site or our services.</p>
 <h2>2. Services Offered</h2>
@@ -43,7 +43,7 @@ const BODY_HTML = `<div style="max-width:820px;margin:0 auto;padding:48px 24px;f
 <p>By providing your contact information, you agree that we may contact you by email, telephone, and, where you have consented, text message, regarding your inquiries, appointments, and services, including through automated systems. See our Privacy Policy and SMS Communications and Consent Policy.</p>
 <h2>15. SMS Terms</h2>
 <p>If you opt in to text messages, the following apply:</p>
-<p>- <strong>Consent is not a condition of purchase.</strong> You are not required to agree to receive marketing texts to buy any product or service. - <strong>Message frequency varies</strong> based on your interactions with us. - <strong>Message and data rates may apply</strong> according to your mobile carrier's plan. - <strong>Reply STOP to opt out</strong> of text messages at any time. - <strong>Reply HELP for assistance</strong>, or contact us at dr.lars@thresholdhp.com. - <strong>Carriers are not liable</strong> for delayed or undelivered messages.</p>
+<p>- Consent is not a condition of purchase. You are not required to agree to receive marketing texts to buy any product or service. - Message frequency varies based on your interactions with us. - Message and data rates may apply according to your mobile carrier's plan. - Reply STOP to opt out of text messages at any time. - Reply HELP for assistance, or contact us at dr.lars@thresholdhp.com. - Carriers are not liable for delayed or undelivered messages.</p>
 <p>Full details are in our SMS Communications and Consent Policy.</p>
 <h2>16. Arbitration and Governing Law</h2>
 <p>These Terms are governed by the laws of the Commonwealth of Virginia, without regard to its conflict-of-laws principles. Except where prohibited by law, any dispute arising out of or relating to these Terms or our services will be resolved through binding arbitration on an individual basis, and you and Threshold waive the right to participate in a class action. Either party may seek relief in a small-claims court for qualifying claims.</p>
@@ -53,7 +53,6 @@ const BODY_HTML = `<div style="max-width:820px;margin:0 auto;padding:48px 24px;f
 <p>We may revise these Terms from time to time. The "Effective date" above indicates the most recent revision. Your continued use of the Site or services after changes become effective constitutes acceptance of the revised Terms.</p>
 <h2>19. Contact Information</h2>
 <p>Dr. Lars Health Consulting Inc. (DBA Threshold Health &amp; Performance) 1908 Reston Metro Plaza, Reston, Virginia 20190, United States Email: dr.lars@thresholdhp.com Website: https://www.thresholdhp.com</p>
-<p style="font-size:.85rem;color:#6B6B7E"><em>Note: This document is a comprehensive compliance-oriented template prepared for the business and should be reviewed by qualified legal counsel before publication.</em></p>
 </div>`
 
 export default function TermsAndConditionsPage() {

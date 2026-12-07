@@ -12,13 +12,13 @@ export const metadata: Metadata = {
 
 const BODY_HTML = `<div style="max-width:820px;margin:0 auto;padding:48px 24px;font-family:Nunito Sans,Helvetica,Arial,sans-serif;color:#1a1a2e;line-height:1.6">
 <h1 style="font-family:Cormorant Garamond,Georgia,serif;font-size:2.4rem;color:#7002AB">Privacy Policy</h1>
-<p><strong>Effective date:</strong> November 15, 2026</p>
+<p>Effective date: November 15, 2026</p>
 <h2>1. Introduction</h2>
 <p>Threshold Health &amp; Performance ("Threshold," "we," "us," or "our"), operated by Dr. Lars Health Consulting Inc., is a premium physical therapy and performance practice based in Virginia. We provide clinical care, remote coaching, performance consulting, strength and conditioning guidance, mobility and recovery programming, and educational content to clients and prospective clients across the United States.</p>
 <p>This Privacy Policy explains what information we collect, how we collect it, how we use and protect it, and the choices you have. It applies to thresholdhp.com (the "Site"), our intake and scheduling tools, and our email and text-message communications. By using the Site or providing your information to us, you agree to the practices described here.</p>
 <h2>2. Information We Collect</h2>
 <p>We collect the following categories of information:</p>
-<p>- <strong>Identity and contact information:</strong> your name, email address, telephone number, and mailing address. - <strong>Health and performance information:</strong> information you choose to share about your symptoms, injuries, history, training, and goals so we can deliver appropriate care and programming. - <strong>Scheduling and service information:</strong> appointment details, service selections, intake responses, and communications with us. - <strong>Payment information:</strong> processed by our third-party payment processor; we do not collect or store full payment card numbers on our own systems. - <strong>Technical and usage information:</strong> IP address, browser and device characteristics, pages viewed, and referring sources, collected automatically through cookies and similar technologies.</p>
+<p>- Identity and contact information: your name, email address, telephone number, and mailing address. - Health and performance information: information you choose to share about your symptoms, injuries, history, training, and goals so we can deliver appropriate care and programming. - Scheduling and service information: appointment details, service selections, intake responses, and communications with us. - Payment information: processed by our third-party payment processor; we do not collect or store full payment card numbers on our own systems. - Technical and usage information: IP address, browser and device characteristics, pages viewed, and referring sources, collected automatically through cookies and similar technologies.</p>
 <h2>3. How We Collect Information</h2>
 <p>We collect information when you:</p>
 <p>- Submit a contact, lead, intake, or scheduling form on the Site; - Communicate with us by phone, email, or text message; - Book or attend an appointment or enroll in a program; - Make a payment; or - Browse the Site, where cookies and analytics tools collect technical and usage data automatically.</p>
@@ -43,7 +43,7 @@ const BODY_HTML = `<div style="max-width:820px;margin:0 auto;padding:48px 24px;f
 <h2>12. Mobile Information Handling</h2>
 <p>We treat mobile telephone numbers and SMS opt-in data with particular care. This information is used only to deliver the messaging you have consented to and to support that service.</p>
 <h2>13. No Sale or Sharing of Mobile Information for Marketing</h2>
-<p><strong>Mobile information will not be sold or shared with third parties or affiliates for marketing or promotional purposes. No mobile information or SMS opt-in data is shared with third parties for their independent marketing.</strong> Information may be shared only with subcontractors that directly support our messaging operations (for example, our CRM and SMS delivery providers), solely to provide the service and subject to confidentiality obligations.</p>
+<p>Mobile information will not be sold or shared with third parties or affiliates for marketing or promotional purposes. No mobile information or SMS opt-in data is shared with third parties for their independent marketing. Information may be shared only with subcontractors that directly support our messaging operations (for example, our CRM and SMS delivery providers), solely to provide the service and subject to confidentiality obligations.</p>
 <h2>14. Health Information Notice (HIPAA-Adjacent)</h2>
 <p>Some services we provide are physical therapy services, and certain information you share is health-related. Where we act as a covered entity or business associate under the Health Insurance Portability and Accountability Act (HIPAA), we handle protected health information in accordance with applicable law and any separate Notice of Privacy Practices we provide. Many of our performance, coaching, and educational offerings are wellness services that may not be subject to HIPAA. This Privacy Policy does not itself create any HIPAA rights or guarantees, and where a separate Notice of Privacy Practices applies, that notice governs the handling of protected health information.</p>
 <h2>15. Data Security</h2>
@@ -56,7 +56,6 @@ const BODY_HTML = `<div style="max-width:820px;margin:0 auto;padding:48px 24px;f
 <p>We may update this Privacy Policy from time to time to reflect changes in our practices or legal requirements. The "Effective date" above indicates the most recent revision, and material changes will be posted on this page.</p>
 <h2>19. Contact Information</h2>
 <p>Dr. Lars Health Consulting Inc. (DBA Threshold Health &amp; Performance) 1908 Reston Metro Plaza, Reston, Virginia 20190, United States Email: dr.lars@thresholdhp.com Website: https://www.thresholdhp.com</p>
-<p style="font-size:.85rem;color:#6B6B7E"><em>Note: This document is a comprehensive compliance-oriented template prepared for the business and should be reviewed by qualified legal counsel before publication.</em></p>
 </div>`
 
 export default function PrivacyPolicyPage() {
