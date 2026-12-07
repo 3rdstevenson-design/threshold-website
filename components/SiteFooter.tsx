@@ -47,6 +47,7 @@ export default function SiteFooter() {
         <nav aria-label="Legal" className="md:col-span-4">
           <ul className="space-y-3 font-montserrat text-[0.9375rem]">
             <li><Link href="/privacy-policy" className={linkCls}>Privacy Policy</Link></li>
+            <li><Link href="/notice-of-privacy-practices" className={linkCls}>Notice of Privacy Practices</Link></li>
             <li><Link href="/terms-and-conditions" className={linkCls}>Terms &amp; Conditions</Link></li>
             <li><Link href="/sms-policy" className={linkCls}>SMS Policy</Link></li>
             <li><Link href="/good-faith-estimate" className={linkCls}>Good Faith Estimate</Link></li>

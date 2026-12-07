@@ -162,6 +162,27 @@
   text-underline-offset: 0.2em;
 }
 
+/* Tailwind's reset strips paragraph gaps, heading sizes and bullets from the legal HTML. A legal body
+   that adds .legal-spaced gets them back (the Notice of Privacy Practices, 2026-12-07). The four older
+   legal pages don't carry the class yet, so they look as they did. */
+.legal-doc .legal-spaced p,
+.legal-doc .legal-spaced ul {
+  margin: 0 0 1rem;
+}
+.legal-doc .legal-spaced ul {
+  list-style: disc;
+}
+.legal-doc .legal-spaced h1 {
+  line-height: 1.15;
+  margin: 0 0 1.5rem;
+  text-wrap: balance;
+}
+.legal-doc .legal-spaced h2 {
+  font-size: 1.6rem;
+  line-height: 1.25;
+  margin: 2.5rem 0 0.75rem;
+}
+
 /* ---------- Moments (Lars kept these three on 2026-11-15; photo chapters were dropped) ----------
    Words fill in: components/moments/WordHighlight.tsx (unused since 2026-11-26, when the line it animated was rejected).
    Headline behind you: the hero's cut-out stands over the headline (app/page.tsx); layout only, no motion.
