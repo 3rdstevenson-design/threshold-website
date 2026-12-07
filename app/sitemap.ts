@@ -16,5 +16,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${SITE_URL}/contact`, changeFrequency: 'yearly', priority: 0.5 },
     // The No Surprises Act wants the Good Faith Estimate notice easy to find from a search engine.
     { url: `${SITE_URL}/good-faith-estimate`, changeFrequency: 'yearly', priority: 0.3 },
+    // HIPAA wants the Notice of Privacy Practices posted on the site; listed so patients can search for it.
+    { url: `${SITE_URL}/notice-of-privacy-practices`, changeFrequency: 'yearly', priority: 0.3 },
   ]
 }
