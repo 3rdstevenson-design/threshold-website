@@ -52,7 +52,6 @@ const BODY_HTML = `<div style="max-width:820px;margin:0 auto;padding:48px 24px;f
 <p>Dr. Lars Health Consulting Inc. (DBA Threshold Health &amp; Performance) 1908 Reston Metro Plaza, Reston, Virginia 20190, United States Email: dr.lars@thresholdhp.com Website: https://www.thresholdhp.com</p>
 <h2>18. Carrier Disclaimer</h2>
 <p>Carriers are not liable for delayed or undelivered messages. Message delivery is subject to carrier and device availability and conditions outside our control.</p>
-<p style="font-size:.85rem;color:#6B6B7E"><em>Note: This document is a comprehensive compliance-oriented template prepared for A2P 10DLC registration and carrier review and should be reviewed by qualified legal counsel before publication.</em></p>
 </div>`
 
 export default function SmsPolicyPage() {

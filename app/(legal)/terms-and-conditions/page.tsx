@@ -53,7 +53,6 @@ const BODY_HTML = `<div style="max-width:820px;margin:0 auto;padding:48px 24px;f
 <p>We may revise these Terms from time to time. The "Effective date" above indicates the most recent revision. Your continued use of the Site or services after changes become effective constitutes acceptance of the revised Terms.</p>
 <h2>19. Contact Information</h2>
 <p>Dr. Lars Health Consulting Inc. (DBA Threshold Health &amp; Performance) 1908 Reston Metro Plaza, Reston, Virginia 20190, United States Email: dr.lars@thresholdhp.com Website: https://www.thresholdhp.com</p>
-<p style="font-size:.85rem;color:#6B6B7E"><em>Note: This document is a comprehensive compliance-oriented template prepared for the business and should be reviewed by qualified legal counsel before publication.</em></p>
 </div>`
 
 export default function TermsAndConditionsPage() {
