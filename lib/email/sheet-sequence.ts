@@ -1,5 +1,5 @@
 import { GUIDE, type GuideForm, type GuideLead } from '@/lib/guide-lead'
-import { LEGACY_SITE_URL } from '@/lib/site'
+import { SITE_URL } from '@/lib/site'
 import { callScript } from './guide-script'
 import { renderEmail } from './render'
 import { nineAmEasternAfter } from './schedule'
@@ -14,8 +14,11 @@ export function isTestAddress(email: string): boolean {
   return email.toLowerCase().includes('+baadtest')
 }
 
-/** The PDF always comes from the live site: preview deployments sit behind Vercel's login, which Google can't pass. */
-export const GUIDE_PDF_URL = `${LEGACY_SITE_URL}${GUIDE.pdfPath}`
+/**
+ * The PDF always comes from the live site: preview deployments sit behind Vercel's login, which Google can't pass.
+ * larsstevenson.com since 2026-12-16, once the guide-signups Apps Script was redeployed to accept it (ATTACH_HOSTS).
+ */
+export const GUIDE_PDF_URL = `${SITE_URL}${GUIDE.pdfPath}`
 
 export type ScriptEmail = {
   step: SequenceStep
