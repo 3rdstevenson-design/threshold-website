@@ -37,7 +37,7 @@ export type EmailCopy = {
 export const SIGN_OFF = 'Be Good. Help Someone. Learn Lots.'
 export const SIGNATURE = ['Dr. Lars Stevenson, PT, DPT', 'Threshold Health & Performance']
 export const POSTAL_ADDRESS = 'Threshold Health & Performance, 1908 Reston Metro Plaza, Reston, VA 20190'
-export const WHY_LINE = "You're getting this because you asked for my Stretch Smarter guide on thresholdhp.com."
+export const WHY_LINE = "You're getting this because you asked for my Stretch Smarter guide on larsstevenson.com."
 /** CAN-SPAM: commercial email sent without opt-in wording on the form must say it's promotional. */
 export const PROMO_LINE = 'This is a promotional email from Threshold Health & Performance.'
 
@@ -61,14 +61,14 @@ export const SEQUENCE: EmailCopy[] = [
       {
         link: {
           label: 'Book a free call',
-          href: 'https://www.thresholdhp.com/book?utm_source=baad-guide&utm_medium=email&utm_campaign=thanks',
+          href: 'https://www.larsstevenson.com/book?utm_source=baad-guide&utm_medium=email&utm_campaign=thanks',
         },
       },
       'Not near Reston? I coach online too.',
       {
         link: {
           label: 'See online coaching',
-          href: 'https://www.thresholdhp.com/online-coaching?utm_source=baad-guide&utm_medium=email&utm_campaign=thanks',
+          href: 'https://www.larsstevenson.com/online-coaching?utm_source=baad-guide&utm_medium=email&utm_campaign=thanks',
         },
       },
     ],
@@ -91,7 +91,7 @@ export const SEQUENCE: EmailCopy[] = [
     ],
     link: {
       label: 'Book a free call',
-      href: 'https://www.thresholdhp.com/book?utm_source=baad-guide&utm_medium=email&utm_campaign=d2',
+      href: 'https://www.larsstevenson.com/book?utm_source=baad-guide&utm_medium=email&utm_campaign=d2',
     },
     after: [],
   },
@@ -109,7 +109,7 @@ export const SEQUENCE: EmailCopy[] = [
     ],
     link: {
       label: 'Book your free call',
-      href: 'https://www.thresholdhp.com/book?utm_source=baad-guide&utm_medium=email&utm_campaign=d5',
+      href: 'https://www.larsstevenson.com/book?utm_source=baad-guide&utm_medium=email&utm_campaign=d5',
     },
     after: [],
     postscript: 'P.S. Rather ask a question first? Hit reply. It comes straight to me.',

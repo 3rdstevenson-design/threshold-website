@@ -60,7 +60,7 @@ describe('formatLeadMessage', () => {
     const r = parseContact(valid);
     if (r.kind !== 'lead') throw new Error('expected a lead');
     const text = formatLeadMessage(r.lead, new Date('2026-11-06T19:05:00Z'));
-    expect(text).toContain('New website lead (thresholdhp.com/contact)');
+    expect(text).toContain('New website lead (larsstevenson.com/contact)');
     expect(text).toContain('Name: Jane Doe');
     expect(text).toContain('Phone: +17035550100');
     expect(text).toContain('Email: jane@example.com');

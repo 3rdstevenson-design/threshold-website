@@ -1,5 +1,5 @@
 /**
- * Website contact form (thresholdhp.com/contact): validation, and the lead message Lars gets on Telegram.
+ * Website contact form (larsstevenson.com/contact): validation, and the lead message Lars gets on Telegram.
  *
  * The form used to create a GoHighLevel contact. GHL was cancelled on 2026-07-02 (ADR-012), and the
  * site never had a GHL key in production, so every submission failed. Each lead now goes to Lars on
@@ -74,7 +74,7 @@ export function formatLeadMessage(lead: ContactLead, receivedAt: Date): string {
     timeStyle: 'short',
   });
   return [
-    'New website lead (thresholdhp.com/contact)',
+    'New website lead (larsstevenson.com/contact)',
     `Name: ${name}`,
     `Phone: ${lead.phone}`,
     `Email: ${lead.email}`,

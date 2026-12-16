@@ -2,8 +2,14 @@
 // NAP (name/address/phone), and social profiles. Consumed by metadata,
 // sitemap, robots, the footer, and JSON-LD so they never drift apart.
 
-// The apex (thresholdhp.com) 307s to www on Vercel, so www is canonical.
-export const SITE_URL = 'https://www.thresholdhp.com'
+// The apex (larsstevenson.com) redirects to www on Vercel, so www is canonical. thresholdhp.com, the old address,
+// forwards here page for page (next.config.js); it stays registered (Lars, 2026-12-16).
+export const SITE_URL = 'https://www.larsstevenson.com'
+
+// The old address. The guide-signups Apps Script only accepts attachments from this host until it's redeployed with
+// the new one (apps-script/guide-signups/Code.gs, ATTACH_HOSTS), so the guide PDF link the script fetches stays here;
+// next.config.js keeps /guides and /api on this host unredirected.
+export const LEGACY_SITE_URL = 'https://www.thresholdhp.com'
 
 export const SITE_NAME = 'Threshold Health & Performance'
 export const SITE_TAGLINE = "It's time to cross your threshold."

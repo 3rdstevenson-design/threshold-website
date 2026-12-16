@@ -1,5 +1,5 @@
 /**
- * Guide signup (the Stretch Smarter / BAAD guide on thresholdhp.com): validation, the signup record, and the
+ * Guide signup (the Stretch Smarter / BAAD guide on larsstevenson.com): validation, the signup record, and the
  * message Lars gets on Telegram for each signup. Since 2026-11-27 the signup is logged in the "Threshold guide
  * signups" Sheet and the emails go out through Gmail (lib/email/sheet-sequence.ts): the guide now, day 2 and day 5.
  * Resend (lib/email/start-sequence.ts) is only the fallback while the script isn't configured. Email only, no download.
@@ -136,7 +136,7 @@ function sheetLine(result: SheetSignupResult | null, error: string | null): stri
 export function formatGuideMessage(lead: GuideLead, consent: ConsentRecord, delivery: GuideDelivery): string {
   const where = delivery.via === 'sheet' ? `${delivery.form} form on ${consent.page}` : `form v${consent.version} on ${consent.page}`
   return [
-    'New guide signup (thresholdhp.com)',
+    'New guide signup (larsstevenson.com)',
     `Name: ${lead.firstName}`,
     `Email: ${lead.email}`,
     `Guide: ${GUIDE.title} (${GUIDE.subtitle})`,
