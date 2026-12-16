@@ -56,7 +56,7 @@ describe('buildEmails', () => {
   it('attaches the PDF from the live site to the guide only, even on a preview', () => {
     const emails = buildEmails({ firstName: 'Pat', email: 'pat@example.com' }, 'https://preview.vercel.app', NOW)
     expect(emails[0].attach).toEqual({ url: GUIDE_PDF_URL, name: 'Stretch-Smarter-The-BAAD-Model.pdf' })
-    expect(GUIDE_PDF_URL).toBe('https://www.thresholdhp.com/guides/stretch-smarter-k7q2m9.pdf')
+    expect(GUIDE_PDF_URL).toBe('https://www.larsstevenson.com/guides/stretch-smarter-k7q2m9.pdf')
     expect(emails[1].attach).toBeUndefined()
     expect(emails[2].attach).toBeUndefined()
     expect(emails[0].due).toBeUndefined()
