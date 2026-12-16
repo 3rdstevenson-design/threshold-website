@@ -5,7 +5,7 @@ export const metadata: Metadata = {
   title: { absolute: 'Terms & Conditions | Threshold Health & Performance' },
   ...pageMeta({
     fullTitle: 'Terms & Conditions | Threshold Health & Performance',
-    description: 'The terms and conditions governing use of thresholdhp.com and Threshold Health & Performance services.',
+    description: 'The terms and conditions governing use of larsstevenson.com and Threshold Health & Performance services.',
     path: '/terms-and-conditions',
   }),
 }
@@ -14,7 +14,7 @@ const BODY_HTML = `<div style="max-width:820px;margin:0 auto;padding:48px 24px;f
 <h1 style="font-family:Cormorant Garamond,Georgia,serif;font-size:2.4rem;color:#7002AB">Terms &amp; Conditions</h1>
 <p>Effective date: November 15, 2026</p>
 <h2>1. Acceptance of Terms</h2>
-<p>These Terms &amp; Conditions ("Terms") govern your access to and use of thresholdhp.com (the "Site") and the services provided by Threshold Health &amp; Performance, operated by Dr. Lars Health Consulting Inc. ("Threshold," "we," "us," or "our"). By accessing the Site, communicating with us, or using our services, you agree to these Terms. If you do not agree, do not use the Site or our services.</p>
+<p>These Terms &amp; Conditions ("Terms") govern your access to and use of larsstevenson.com (the "Site") and the services provided by Threshold Health &amp; Performance, operated by Dr. Lars Health Consulting Inc. ("Threshold," "we," "us," or "our"). By accessing the Site, communicating with us, or using our services, you agree to these Terms. If you do not agree, do not use the Site or our services.</p>
 <h2>2. Services Offered</h2>
 <p>Threshold provides premium physical therapy, remote coaching, performance consulting, strength and conditioning guidance, mobility and recovery programming, and educational content. Specific services, deliverables, scheduling, and fees are described at the time of engagement. We may modify, add, or discontinue services at our discretion.</p>
 <h2>3. No Medical Emergency</h2>

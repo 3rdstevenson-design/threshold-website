@@ -9,7 +9,7 @@ import BookPageContent from '@/components/BookPageContent'
 // evaluation (Lars, 2026-12-02).
 export const metadata: Metadata = {
   ...bookMetadata,
-  alternates: { canonical: 'https://www.thresholdhp.com/book' },
+  alternates: { canonical: 'https://www.larsstevenson.com/book' },
   robots: { index: false, follow: true },
 }
 

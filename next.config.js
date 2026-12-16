@@ -8,6 +8,20 @@ const nextConfig = {
   experimental: {
     outputFileTracingIncludes: { '/api/guide': ['./public/guides/**/*'] },
   },
+  // thresholdhp.com, the old address, forwards every page to the same page on larsstevenson.com (Lars, 2026-12-16;
+  // the domain stays registered so it can host a Threshold site again later). /api and /guides stay served on the old
+  // host: emails already sent carry its unsubscribe links, and the guide-signups Apps Script posts alerts there and
+  // fetches the guide PDF from there (lib/site.ts, LEGACY_SITE_URL). permanent = 308, which Google treats as a 301.
+  async redirects() {
+    return [
+      {
+        source: '/:path((?!api/|guides/).*)',
+        has: [{ type: 'host', value: '(?:www\\.)?thresholdhp\\.com' }],
+        destination: 'https://www.larsstevenson.com/:path',
+        permanent: true,
+      },
+    ]
+  },
   // The guide PDF is delivered by email only; tell search engines never to index it.
   async headers() {
     return [{ source: '/guides/:path*', headers: [{ key: 'X-Robots-Tag', value: 'noindex, nofollow' }] }]

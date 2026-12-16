@@ -20,7 +20,7 @@ function page(title: string, body: string, status = 200): Response {
 <title>${title} | Threshold Health &amp; Performance</title></head>
 <body style="margin:0;background:#FFFFFF;color:#0D0D18;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;">
 <main style="max-width:480px;margin:0 auto;padding:72px 20px;">
-<p style="margin:0 0 40px;font-size:15px;"><a href="https://www.thresholdhp.com/" style="color:#0D0D18;text-decoration:none;font-weight:600;">Threshold Health &amp; Performance</a></p>
+<p style="margin:0 0 40px;font-size:15px;"><a href="https://www.larsstevenson.com/" style="color:#0D0D18;text-decoration:none;font-weight:600;">Threshold Health &amp; Performance</a></p>
 <h1 style="font-size:30px;font-weight:600;line-height:1.2;margin:0 0 16px;">${title}</h1>
 ${body}
 </main></body></html>`

@@ -1,5 +1,5 @@
 // Single source of truth for the public booking URL.
-// Routes to /book on thresholdhp.com, which embeds Practice Better's booking
+// Routes to /book on larsstevenson.com, which embeds Practice Better's booking
 // widget (components/BookingWidget.tsx) with two tabs: the free call and the
 // in-person evaluation (Lars, 2026-11-27). /book#evaluation opens on the
 // evaluation. Submissions create real PB appointments, the same as the
@@ -24,6 +24,6 @@ export const HANDOFF_BOOKING_PAGE = 'https://scheduler.zoom.us/lars-stevenson/th
 // /intro-call. Replaced Calendly's "Strategy Call" on 2026-11-14 and took the
 // site's "intro call" name. 30 min on Zoom, 4 h notice, 3 intake questions.
 // Availability "Intro Call": Tue 8-6, Thu 8-12:30, Sat 2-6 ET.
-// thresholdhp.com/intro-call is the link to hand out, so PDFs and DMs keep
+// larsstevenson.com/intro-call is the link to hand out, so PDFs and DMs keep
 // working if the scheduler changes again.
 export const INTRO_CALL_BOOKING_PAGE = 'https://scheduler.zoom.us/lars-stevenson/intro-call'
