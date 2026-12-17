@@ -105,7 +105,7 @@ export default function ContactForm() {
       <label className="flex gap-3 items-start cursor-pointer">
         <input type="checkbox" name="smsConsent" className="mt-1 h-4 w-4 accent-[#7002AB]" />
         <span className="text-small text-ink-soft">
-          I agree to receive transactional text messages from Dr. Lars Stevenson (Dr. Lars Health Consulting Inc.)
+          I agree to receive transactional text messages from Dr. Lars Stevenson of Dr. Lars Health Consulting Inc.
           (appointment reminders, follow-ups, and account updates) at the number provided. Message
           frequency varies. Message and data rates may apply. Reply STOP to opt out, HELP for help.
         </span>
