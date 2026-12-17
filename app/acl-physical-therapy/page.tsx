@@ -26,7 +26,7 @@ export const metadata: Metadata = {
   ...pageMeta({
     fullTitle: PAGE_TITLE,
     description:
-      'Physical therapy for ACL tears and ACL surgery in Reston, VA with Dr. Lars Stevenson, DPT: from the early weeks to return-to-sport testing. No referral needed.',
+      'Physical therapy for ACL tears and ACL surgery in Reston, VA with Dr. Lars Stevenson, DPT: from the early weeks to return-to-sport testing. No referral needed to start.',
     path: '/acl-physical-therapy',
   }),
 }

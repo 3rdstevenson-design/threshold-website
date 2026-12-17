@@ -7,6 +7,9 @@ import { join, relative } from 'node:path'
 import { fileURLToPath } from 'node:url'
 
 const REJECTED = [/halfway/i, /rest of the way/i, /pain backs off/i, /other half/i, /then trust it/i]
+// 2026-12-17: Virginia lets a DPT evaluate and treat for up to 60 days without a referral (Code of Virginia
+// § 54.1-3482(B)), so copy never says "no referral needed" without "to start". The ACL page's description had dropped it.
+const REFERRAL = /no referral (is )?needed(?! to start)/i
 const root = join(fileURLToPath(new URL('.', import.meta.url)), '..')
 
 function files(dir) {
@@ -23,10 +26,11 @@ for (const dir of ['app', 'components', 'lib']) {
   for (const f of files(join(root, dir))) {
     const text = readFileSync(f, 'utf8')
     for (const re of REJECTED) if (re.test(text)) hits.push(`${relative(root, f)} matches ${re}`)
+    if (REFERRAL.test(text)) hits.push(`${relative(root, f)} says "no referral needed" without "to start"`)
   }
 }
 if (hits.length) {
-  console.error(`Rejected copy found (Lars, 2026-11-26). Take it out before building:\n${hits.join('\n')}`)
+  console.error(`Rejected copy found (Lars, 2026-11-26) or referral wording without "to start". Fix it before building:\n${hits.join('\n')}`)
   process.exit(1)
 }
 console.log('Rejected-copy check passed.')

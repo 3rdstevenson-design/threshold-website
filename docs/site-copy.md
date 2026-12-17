@@ -306,7 +306,7 @@ I coach your return to training online, after rehab: a plan built around you, co
 
 ## ACL physical therapy ( /acl-physical-therapy, new 2026-11-27, approved by you the same day )
 
-*(Title: "Physical Therapy for ACL Tears and Surgery in Reston, VA". Description: "Physical therapy for ACL tears and ACL surgery in Reston, VA with Dr. Lars Stevenson, DPT: from the early weeks to return-to-sport testing. No referral needed.")*
+*(Title: "Physical Therapy for ACL Tears and Surgery in Reston, VA". Description: "Physical therapy for ACL tears and ACL surgery in Reston, VA with Dr. Lars Stevenson, DPT: from the early weeks to return-to-sport testing. No referral needed to start.")*
 
 # Physical therapy for ACL tears in Reston
 
