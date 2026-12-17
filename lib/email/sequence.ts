@@ -35,11 +35,12 @@ export type EmailCopy = {
 }
 
 export const SIGN_OFF = 'Be Good. Help Someone. Learn Lots.'
-export const SIGNATURE = ['Dr. Lars Stevenson, PT, DPT', 'Threshold Health & Performance']
-export const POSTAL_ADDRESS = 'Threshold Health & Performance, 1908 Reston Metro Plaza, Reston, VA 20190'
+// The full signature, as on every email since 2026-12-16 (email rule A6); no practice name (Lars, 2026-12-17).
+export const SIGNATURE = ['Dr. Lars Stevenson, PT, DPT', '402-536-0203 · larsstevenson.com']
+export const POSTAL_ADDRESS = 'Dr. Lars Health Consulting Inc., 1908 Reston Metro Plaza, Reston, VA 20190'
 export const WHY_LINE = "You're getting this because you asked for my Stretch Smarter guide on larsstevenson.com."
 /** CAN-SPAM: commercial email sent without opt-in wording on the form must say it's promotional. */
-export const PROMO_LINE = 'This is a promotional email from Threshold Health & Performance.'
+export const PROMO_LINE = 'This is a promotional email from Dr. Lars Stevenson.'
 
 /** `{guideUrl}` is replaced with the PDF's absolute URL at send time. */
 export const SEQUENCE: EmailCopy[] = [

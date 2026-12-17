@@ -1,7 +1,6 @@
 import Link from 'next/link'
-import LogoMark from '@/components/LogoMark'
 import { BOOKING_URL } from '@/lib/booking'
-import { DISCOVERY_CALL } from '@/lib/site'
+import { DISCOVERY_CALL, SITE_NAME } from '@/lib/site'
 
 // One header for every public page. Same links everywhere; the phone menu is a <details>
 // disclosure, so it works with no JavaScript. Pass `current` to mark the page you're on.
@@ -19,15 +18,17 @@ const LINKS: { key: NavKey; href: string; label: string }[] = [
 export default function SiteHeader({ current }: { current?: NavKey }) {
   return (
     <header className="sticky top-0 z-50 border-b border-hairline bg-paper">
-      <div className="mx-auto flex h-[4.5rem] max-w-page items-center justify-between gap-6 px-5 sm:px-8">
-        <Link href="/" className="group flex items-center gap-3" aria-label="Threshold Health & Performance, home">
-          <LogoMark className="h-6 w-auto text-purple-logo transition-colors duration-150 group-hover:text-purple" />
-          <span className="font-cormorant text-[1.35rem] font-semibold leading-none text-ink">
-            Threshold<span className="hidden sm:inline md:hidden lg:inline"> Health &amp; Performance</span>
-          </span>
+      <div className="mx-auto flex h-[4.5rem] max-w-page items-center justify-between gap-6 px-5 sm:px-8 md:gap-4 lg:gap-6">
+        {/* His name in type is the mark: no logo since 2026-12-17 (Lars). */}
+        <Link
+          href="/"
+          className="whitespace-nowrap py-2 font-cormorant text-[1.45rem] font-semibold leading-none text-ink transition-colors duration-150 hover:text-purple md:text-[1.3rem] lg:text-[1.45rem]"
+          aria-label={`${SITE_NAME}, home`}
+        >
+          {SITE_NAME}
         </Link>
 
-        {/* 768-1023px: the short wordmark and tighter gaps keep every item on one line. */}
+        {/* 768-1023px: a smaller name and tighter gaps keep every item inside the page margin. */}
         <nav aria-label="Main" className="hidden items-center gap-6 md:flex lg:gap-8">
           {LINKS.map((l) => (
             <Link

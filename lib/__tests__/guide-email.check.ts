@@ -79,8 +79,8 @@ async function main() {
   assert.ok(!thanks.body.text.includes('This is a promotional email'))
   const d2 = sentEmails().find((c) => c.body.tags?.some((t: any) => t.value === 'd2'))!
   assert.ok(!('attachments' in d2.body))
-  assert.ok(d2.body.text.includes('This is a promotional email from Threshold Health & Performance.'))
-  assert.ok(d2.body.html.includes('This is a promotional email from Threshold Health &amp; Performance.'))
+  assert.ok(d2.body.text.includes('This is a promotional email from Dr. Lars Stevenson.'))
+  assert.ok(d2.body.html.includes('This is a promotional email from Dr. Lars Stevenson.'))
   assert.ok(!('scheduled_at' in thanks.body))
   // The guide email's unsubscribe token cancels both follow-ups.
   const tok = decodeURIComponent(thanks.body.headers['List-Unsubscribe'].match(/t=([^>]+)/)[1])

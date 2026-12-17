@@ -1,13 +1,14 @@
 import type { Metadata } from 'next'
 import { pageMeta } from '@/lib/metadata'
+import { SITE_NAME, LEGAL_NAME } from '@/lib/site'
 import ContactForm from './ContactForm'
 import InstagramLink from '@/components/InstagramLink'
 
 export const metadata: Metadata = {
-  title: { absolute: 'Contact & Text Updates | Threshold Health & Performance, Reston VA' },
+  title: { absolute: `Contact & Text Updates | ${SITE_NAME}, Reston VA` },
   ...pageMeta({
-    fullTitle: 'Contact & Text Updates | Threshold Health & Performance, Reston VA',
-    description: 'Get in touch with Dr. Lars Stevenson at Threshold Health & Performance, and opt in to text updates (appointment reminders, follow-ups, and occasional offers).',
+    fullTitle: `Contact & Text Updates | ${SITE_NAME}, Reston VA`,
+    description: 'Get in touch with Dr. Lars Stevenson and opt in to text updates (appointment reminders, follow-ups, and occasional offers).',
     path: '/contact',
   }),
 }
@@ -17,7 +18,7 @@ export const metadata: Metadata = {
 export default function ContactPage() {
   return (
     <div className="mx-auto max-w-2xl px-5 py-16 sm:px-8 md:py-24">
-      <h1 className="font-cormorant text-h2 font-medium text-ink">Contact Threshold Health &amp; Performance</h1>
+      <h1 className="font-cormorant text-h2 font-medium text-ink">Contact {SITE_NAME}</h1>
       <p className="mb-10 mt-5 text-lede text-ink-soft">
         Send me a note and, if you&apos;d like, opt in to text updates so I can reach you with
         appointment reminders, follow-ups, and the occasional offer. I read these myself.
@@ -48,7 +49,7 @@ export default function ContactPage() {
             Instagram:{' '}
             <InstagramLink showHandle iconClassName="h-3.5 w-3.5" className="link align-middle" />
           </li>
-          <li>Mailing address: Threshold Health &amp; Performance, 1908 Reston Metro Plaza, Reston, VA 20190</li>
+          <li>Mailing address: {LEGAL_NAME}, 1908 Reston Metro Plaza, Reston, VA 20190</li>
         </ul>
       </div>
     </div>

@@ -1,20 +1,21 @@
 import type { Metadata } from 'next'
 import { pageMeta } from '@/lib/metadata'
+import { SITE_NAME } from '@/lib/site'
 
 export const metadata: Metadata = {
-  title: { absolute: 'Privacy Policy | Threshold Health & Performance' },
+  title: { absolute: `Privacy Policy | ${SITE_NAME}` },
   ...pageMeta({
-    fullTitle: 'Privacy Policy | Threshold Health & Performance',
-    description: 'How Threshold Health & Performance collects, uses, and protects your information, including SMS consent and mobile data handling.',
+    fullTitle: `Privacy Policy | ${SITE_NAME}`,
+    description: 'How Dr. Lars Health Consulting Inc. collects, uses, and protects your information, including SMS consent and mobile data handling.',
     path: '/privacy-policy',
   }),
 }
 
 const BODY_HTML = `<div style="max-width:820px;margin:0 auto;padding:48px 24px;font-family:Nunito Sans,Helvetica,Arial,sans-serif;color:#1a1a2e;line-height:1.6">
 <h1 style="font-family:Cormorant Garamond,Georgia,serif;font-size:2.4rem;color:#7002AB">Privacy Policy</h1>
-<p>Effective date: November 15, 2026</p>
+<p>Effective date: December 17, 2026</p>
 <h2>1. Introduction</h2>
-<p>Threshold Health &amp; Performance ("Threshold," "we," "us," or "our"), operated by Dr. Lars Health Consulting Inc., is a premium physical therapy and performance practice based in Virginia. We provide clinical care, remote coaching, performance consulting, strength and conditioning guidance, mobility and recovery programming, and educational content to clients and prospective clients across the United States.</p>
+<p>Dr. Lars Health Consulting Inc. ("we," "us," or "our") is a premium physical therapy and performance practice based in Virginia. We provide clinical care, remote coaching, performance consulting, strength and conditioning guidance, mobility and recovery programming, and educational content to clients and prospective clients across the United States.</p>
 <p>This Privacy Policy explains what information we collect, how we collect it, how we use and protect it, and the choices you have. It applies to larsstevenson.com (the "Site"), our intake and scheduling tools, and our email and text-message communications. By using the Site or providing your information to us, you agree to the practices described here.</p>
 <h2>2. Information We Collect</h2>
 <p>We collect the following categories of information:</p>
@@ -23,7 +24,7 @@ const BODY_HTML = `<div style="max-width:820px;margin:0 auto;padding:48px 24px;f
 <p>We collect information when you:</p>
 <p>- Submit a contact, lead, intake, or scheduling form on the Site; - Communicate with us by phone, email, or text message; - Book or attend an appointment or enroll in a program; - Make a payment; or - Browse the Site, where cookies and analytics tools collect technical and usage data automatically.</p>
 <h2>4. SMS Consent and Collection</h2>
-<p>When you provide your mobile telephone number and affirmatively opt in, you give express written consent to receive text messages from Threshold. We collect SMS consent through clearly labeled checkboxes on web, lead, intake, booking, and contact forms, during client onboarding, and through documented verbal consent. Consent to receive marketing text messages is not a condition of purchasing any product or service.</p>
+<p>When you provide your mobile telephone number and affirmatively opt in, you give express written consent to receive text messages from us. We collect SMS consent through clearly labeled checkboxes on web, lead, intake, booking, and contact forms, during client onboarding, and through documented verbal consent. Consent to receive marketing text messages is not a condition of purchasing any product or service.</p>
 <p>Message types may include appointment reminders, follow-ups, intake coordination, service updates, educational content, and promotional offers. Message frequency varies based on your interactions with us. Message and data rates may apply. You may opt out at any time by replying STOP, and you may request assistance by replying HELP. See our SMS Communications and Consent Policy for full details.</p>
 <h2>5. How We Use Your Information</h2>
 <p>We use the information we collect to:</p>
@@ -55,7 +56,7 @@ const BODY_HTML = `<div style="max-width:820px;margin:0 auto;padding:48px 24px;f
 <h2>18. Updates to This Policy</h2>
 <p>We may update this Privacy Policy from time to time to reflect changes in our practices or legal requirements. The "Effective date" above indicates the most recent revision, and material changes will be posted on this page.</p>
 <h2>19. Contact Information</h2>
-<p>Dr. Lars Health Consulting Inc. (DBA Threshold Health &amp; Performance) 1908 Reston Metro Plaza, Reston, Virginia 20190, United States Email: dr.lars@thresholdhp.com Website: https://www.thresholdhp.com</p>
+<p>Dr. Lars Health Consulting Inc., 1908 Reston Metro Plaza, Reston, Virginia 20190, United States Email: dr.lars@thresholdhp.com Website: https://www.larsstevenson.com</p>
 </div>`
 
 export default function PrivacyPolicyPage() {

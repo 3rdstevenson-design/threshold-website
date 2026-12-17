@@ -4,7 +4,7 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "build": "node scripts/check-rejected-lines.mjs && next build",
+    "build": "node scripts/check-rejected-lines.mjs && node scripts/check-practice-name.mjs && next build && node scripts/check-practice-name.mjs --built",
     "start": "next start",
     "lint": "next lint"
   },

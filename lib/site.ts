@@ -6,8 +6,14 @@
 // forwards here page for page (next.config.js); it stays registered (Lars, 2026-12-16).
 export const SITE_URL = 'https://www.larsstevenson.com'
 
-export const SITE_NAME = 'Threshold Health & Performance'
-export const SITE_TAGLINE = "It's time to cross your threshold."
+// Names (Lars, 2026-12-17): the Threshold name and logo are off the site while the brand is on hold; Lars goes by his own
+// name. SITE_NAME is what visitors see (header, footer, page titles, share cards, the WebSite schema). PRACTICE_NAME is
+// the MedicalBusiness name in the schema, the same as the Google Business Profile's. LEGAL_NAME goes wherever a legal
+// name belongs: the legal pages, the copyright line, the mailing address. No d/b/a (Lars, 2026-12-16).
+// scripts/check-practice-name.mjs fails the build if the Threshold name comes back.
+export const SITE_NAME = 'Dr. Lars Stevenson'
+export const PRACTICE_NAME = 'Dr. Lars Stevenson, PT, DPT'
+export const LEGAL_NAME = 'Dr. Lars Health Consulting Inc.'
 export const SITE_DESCRIPTION =
   'Sports and performance physical therapy in Reston, Virginia, with Dr. Lars Stevenson, PT, DPT.'
 

@@ -1,5 +1,6 @@
 import type { Metadata } from 'next'
 import { pageMeta } from '@/lib/metadata'
+import { SITE_NAME } from '@/lib/site'
 
 // HIPAA Notice of Privacy Practices (45 CFR 164.520). A practice with a website has to post its notice
 // there, and the consent form and training intake tell patients it is "posted on the website".
@@ -9,9 +10,9 @@ import { pageMeta } from '@/lib/metadata'
 // In the sitemap and linked from the footer so patients can find it (Lars, 2026-12-07).
 
 export const metadata: Metadata = {
-  title: { absolute: 'Notice of Privacy Practices | Threshold Health and Performance' },
+  title: { absolute: `Notice of Privacy Practices | ${SITE_NAME}` },
   ...pageMeta({
-    fullTitle: 'Notice of Privacy Practices | Threshold Health and Performance',
+    fullTitle: `Notice of Privacy Practices | ${SITE_NAME}`,
     description:
       'This notice describes how medical information about you may be used and disclosed and how you can get access to this information.',
     path: '/notice-of-privacy-practices',
@@ -21,7 +22,7 @@ export const metadata: Metadata = {
 const BODY_HTML = `<div class="legal-spaced" style="max-width:820px;margin:0 auto;padding:48px 24px;font-family:Nunito Sans,Helvetica,Arial,sans-serif;color:#1a1a2e;line-height:1.6">
 <h1 style="font-family:Cormorant Garamond,Georgia,serif;font-size:2.4rem;color:#7002AB">Notice of Privacy Practices</h1>
 <p><strong>Dr. Lars Stevenson PT, DPT, CSCS</strong><br>
-Dr. Lars Health Consulting Inc., doing business as Threshold Health and Performance<br>
+Dr. Lars Health Consulting Inc.<br>
 1908 Reston Metro Plaza, Reston, VA 20190<br>
 <a href="mailto:dr.lars@thresholdhp.com">dr.lars@thresholdhp.com</a> · (402) 536-0203</p>
 <p><strong>THIS NOTICE DESCRIBES HOW MEDICAL INFORMATION ABOUT YOU MAY BE USED AND DISCLOSED AND HOW YOU CAN GET ACCESS TO THIS INFORMATION. PLEASE REVIEW IT CAREFULLY.</strong></p>
@@ -79,7 +80,7 @@ Dr. Lars Health Consulting Inc., doing business as Threshold Health and Performa
 <h2>Changes to the terms of this notice</h2>
 <p>We can change the terms of this notice, and the changes will apply to all information we have about you. The new notice will be available upon request, at our office, and on our website.</p>
 <h2>Contact</h2>
-<p>Privacy questions, requests and complaints: Dr. Lars Stevenson, Privacy Officer, Dr. Lars Health Consulting Inc., doing business as Threshold Health and Performance, 1908 Reston Metro Plaza, Reston, VA 20190 · <a href="mailto:dr.lars@thresholdhp.com">dr.lars@thresholdhp.com</a> · (402) 536-0203. You may ask to discuss this notice with the Privacy Officer at the phone number or email above.</p>
+<p>Privacy questions, requests and complaints: Dr. Lars Stevenson, Privacy Officer, Dr. Lars Health Consulting Inc., 1908 Reston Metro Plaza, Reston, VA 20190 · <a href="mailto:dr.lars@thresholdhp.com">dr.lars@thresholdhp.com</a> · (402) 536-0203. You may ask to discuss this notice with the Privacy Officer at the phone number or email above.</p>
 </div>`
 
 export default function NoticeOfPrivacyPracticesPage() {

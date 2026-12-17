@@ -1,17 +1,18 @@
 import Link from 'next/link'
-import LogoMark from '@/components/LogoMark'
+import { SITE_NAME } from '@/lib/site'
 
 // Top bar and section label shared by the booking pages (/handoff,
 // /intro-call). The nav button jumps to the page's #book section.
+// His name in type replaced the Threshold logo and wordmark (Lars, 2026-12-17).
 export function BookingNav() {
   return (
     <nav className="fixed top-0 left-0 right-0 z-50 bg-obsidian/95 backdrop-blur-sm border-b border-white/5">
       <div className="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
-        <Link href="/" className="flex items-center gap-3 group">
-          <LogoMark className="h-7 w-auto text-clinical-white group-hover:text-threshold-purple transition-colors duration-300" />
-          <span className="font-montserrat text-xs font-semibold tracking-[0.2em] text-clinical-white uppercase">
-            Threshold
-          </span>
+        <Link
+          href="/"
+          className="whitespace-nowrap font-cormorant text-[1.35rem] font-semibold leading-none text-clinical-white hover:text-sterling-silver transition-colors duration-300"
+        >
+          {SITE_NAME}
         </Link>
         <a
           href="#book"

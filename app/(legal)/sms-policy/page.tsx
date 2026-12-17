@@ -1,20 +1,21 @@
 import type { Metadata } from 'next'
 import { pageMeta } from '@/lib/metadata'
+import { SITE_NAME } from '@/lib/site'
 
 export const metadata: Metadata = {
-  title: { absolute: 'SMS Communications & Consent Policy | Threshold Health & Performance' },
+  title: { absolute: `SMS Communications & Consent Policy | ${SITE_NAME}` },
   ...pageMeta({
-    fullTitle: 'SMS Communications & Consent Policy | Threshold Health & Performance',
-    description: 'Threshold Health & Performance SMS messaging program: message types, frequency, STOP/HELP keywords, and how we handle mobile information.',
+    fullTitle: `SMS Communications & Consent Policy | ${SITE_NAME}`,
+    description: 'The SMS messaging program of Dr. Lars Health Consulting Inc.: message types, frequency, STOP/HELP keywords, and how we handle mobile information.',
     path: '/sms-policy',
   }),
 }
 
 const BODY_HTML = `<div style="max-width:820px;margin:0 auto;padding:48px 24px;font-family:Nunito Sans,Helvetica,Arial,sans-serif;color:#1a1a2e;line-height:1.6">
 <h1 style="font-family:Cormorant Garamond,Georgia,serif;font-size:2.4rem;color:#7002AB">SMS Communications &amp; Consent Policy</h1>
-<p>Effective date: May 30, 2026</p>
+<p>Effective date: December 17, 2026</p>
 <h2>1. Program Description</h2>
-<p>This SMS Communications and Consent Policy describes the text-messaging program operated by Threshold Health &amp; Performance ("Threshold," "we," "us," or "our"), operated by Dr. Lars Health Consulting Inc., a physical therapy and performance practice in Virginia. Our messaging program supports client care and communication, including coordination of appointments and services and the delivery of relevant updates and offers to individuals who have opted in.</p>
+<p>This SMS Communications and Consent Policy describes the text-messaging program operated by Dr. Lars Health Consulting Inc. ("we," "us," or "our"), a physical therapy and performance practice in Virginia. Our messaging program supports client care and communication, including coordination of appointments and services and the delivery of relevant updates and offers to individuals who have opted in.</p>
 <h2>2. Types of Messages We Send</h2>
 <p>Depending on your relationship with us and your consent, you may receive:</p>
 <p>- Appointment reminders and confirmations; - Follow-ups and check-ins related to your care or programming; - Intake and scheduling coordination; - Service updates and account-related notices; - Educational content; and - Promotional offers and marketing messages, where you have separately consented to marketing.</p>
@@ -27,7 +28,7 @@ const BODY_HTML = `<div style="max-width:820px;margin:0 auto;padding:48px 24px;f
 <h2>5. Message Frequency</h2>
 <p>Message frequency varies based on your interactions with us, your appointments, and the services you use.</p>
 <h2>6. Message and Data Rates</h2>
-<p>Message and data rates may apply according to the terms of your mobile carrier and plan. Threshold does not charge a fee for the text messages themselves.</p>
+<p>Message and data rates may apply according to the terms of your mobile carrier and plan. We do not charge a fee for the text messages themselves.</p>
 <h2>7. STOP and HELP Instructions</h2>
 <p>You can opt out of text messages at any time by replying STOP to any message. You can request help at any time by replying HELP, or by contacting us using the details in Section 17.</p>
 <h2>8. Opt-Out Processing</h2>
@@ -49,7 +50,7 @@ const BODY_HTML = `<div style="max-width:820px;margin:0 auto;padding:48px 24px;f
 <h2>16. Security</h2>
 <p>We maintain reasonable administrative, technical, and physical safeguards designed to protect the information associated with our messaging program. No system is completely secure, and we cannot guarantee absolute security.</p>
 <h2>17. Contact</h2>
-<p>Dr. Lars Health Consulting Inc. (DBA Threshold Health &amp; Performance) 1908 Reston Metro Plaza, Reston, Virginia 20190, United States Email: dr.lars@thresholdhp.com Website: https://www.thresholdhp.com</p>
+<p>Dr. Lars Health Consulting Inc., 1908 Reston Metro Plaza, Reston, Virginia 20190, United States Email: dr.lars@thresholdhp.com Website: https://www.larsstevenson.com</p>
 <h2>18. Carrier Disclaimer</h2>
 <p>Carriers are not liable for delayed or undelivered messages. Message delivery is subject to carrier and device availability and conditions outside our control.</p>
 </div>`

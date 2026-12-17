@@ -31,12 +31,12 @@ export const FAQS: Record<FaqPage, FaqItem[]> = {
       a: 'Physical therapy where treatment and training sit on one plan, so you get your strength, speed and confidence back for the sport or training you love, and I retest as you go to prove it.',
     },
     {
-      q: 'What does physical therapy at Threshold treat?',
+      q: 'What do you treat with physical therapy?',
       a: 'Sports injuries and the pain that keeps active people out of training: rehab after ACL and meniscus surgery, rotator cuff repairs and shoulder replacements, low back pain and sciatica, neck and hip pain, hamstring tears, ankle sprains, tennis elbow, and getting back to running, pickleball, golf or racquet sports.',
       link: { href: '/physical-therapy', label: 'See physical therapy in Reston' },
     },
     {
-      q: 'Where is Threshold Health & Performance?',
+      q: 'Where is your practice?',
       a: 'In Reston, Virginia. I see athletes and active adults in person, one-on-one, from Reston, Herndon, Tysons, Fairfax, McLean and Great Falls.',
     },
     {
@@ -81,7 +81,7 @@ export const FAQS: Record<FaqPage, FaqItem[]> = {
     },
     {
       q: 'Do you take insurance for physical therapy?',
-      a: 'Threshold is out of network with every insurance plan, so you pay for each visit directly. You can pay for physical therapy with an HSA or FSA card. Check with your plan about what it covers.',
+      a: "I'm out of network with every insurance plan, so you pay for each visit directly. You can pay for physical therapy with an HSA or FSA card. Check with your plan about what it covers.",
     },
     {
       q: 'Do you do physical therapy after ACL surgery?',

@@ -1,18 +1,19 @@
 import type { Metadata } from 'next'
 import { pageMeta } from '@/lib/metadata'
+import { SITE_NAME } from '@/lib/site'
 
-// No Surprises Act notice (45 CFR 149.610(b)(1)(iii)). Threshold is cash-pay, so every patient is self-pay.
+// No Surprises Act notice (45 CFR 149.610(b)(1)(iii)). The practice is cash-pay, so every patient is self-pay.
 // The notice text is CMS's model notice, word for word (Appendix 1, "Right to Receive a Good Faith Estimate of
 // Expected Charges"), except its consumer link, which now redirects to www.cms.gov/medical-bill-rights (wiki
 // reference-no-surprises-act-good-faith-estimate). The rule wants it easy to find from a search engine, so this
 // page is in the sitemap and not noindexed. Linked from the footer (Lars, 2026-11-15).
 
 export const metadata: Metadata = {
-  title: { absolute: 'Good Faith Estimate | Threshold Health & Performance' },
+  title: { absolute: `Good Faith Estimate | ${SITE_NAME}` },
   ...pageMeta({
-    fullTitle: 'Good Faith Estimate | Threshold Health & Performance',
+    fullTitle: `Good Faith Estimate | ${SITE_NAME}`,
     description:
-      'Your right to a Good Faith Estimate of expected charges under the No Surprises Act, and how Threshold Health & Performance provides one.',
+      'Your right to a Good Faith Estimate of expected charges under the No Surprises Act, and how I provide one.',
     path: '/good-faith-estimate',
   }),
 }
@@ -27,7 +28,7 @@ const BODY_HTML = `<div style="max-width:820px;margin:0 auto;padding:48px 24px;f
 <li style="margin-bottom:.75rem">If you receive a bill that is at least $400 more for any provider or facility than your Good Faith Estimate from that provider or facility, you can dispute the bill.</li>
 </ul>
 <p>For questions or more information about your right to a Good Faith Estimate, visit <a href="https://www.cms.gov/medical-bill-rights">www.cms.gov/medical-bill-rights</a>, email <a href="mailto:FederalPPDRQuestions@cms.hhs.gov">FederalPPDRQuestions@cms.hhs.gov</a>, or call 1-800-985-3059.</p>
-<h2>At Threshold Health &amp; Performance</h2>
+<h2>At my practice</h2>
 <p>I don&rsquo;t bill insurance, so this applies to every patient. After you book an evaluation or a plan of care, I send you a written Good Faith Estimate through my patient portal. To get one before you book, email <a href="mailto:dr.lars@thresholdhp.com">dr.lars@thresholdhp.com</a> and I&rsquo;ll send it within 3 business days.</p>
 </div>`
 

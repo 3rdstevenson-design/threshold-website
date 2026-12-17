@@ -1,10 +1,11 @@
 import Link from 'next/link'
 import InstagramLink from '@/components/InstagramLink'
 import { BOOKING_URL } from '@/lib/booking'
-import { SITE_NAME, BUSINESS, DISCOVERY_CALL } from '@/lib/site'
+import { SITE_NAME, LEGAL_NAME, BUSINESS, DISCOVERY_CALL } from '@/lib/site'
 
-// One footer for every public page: the logo (its only appearance), how to reach Lars,
-// the site links and the legal links. Dark, the one dark surface in the light system.
+// One footer for every public page: his name, how to reach Lars, the site links and the
+// legal links. Dark, the one dark surface in the light system. The Threshold logo that sat
+// here came off with the name (Lars, 2026-12-17); the copyright line carries the legal name.
 
 const linkCls = 'text-clinical-white/90 underline-offset-[0.25em] transition-colors duration-150 hover:text-white hover:underline'
 
@@ -13,9 +14,8 @@ export default function SiteFooter() {
     <footer className="bg-ink text-clinical-white">
       <div className="mx-auto grid max-w-page gap-12 px-5 py-16 sm:px-8 md:grid-cols-12 md:py-20">
         <div className="md:col-span-5">
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src="/logo-dark.svg" alt={SITE_NAME} width={208} height={97} className="h-auto w-44" />
-          <address className="mt-8 space-y-1.5 text-small not-italic text-night-muted">
+          <p className="font-cormorant text-[2rem] font-medium leading-none text-white">{SITE_NAME}</p>
+          <address className="mt-6 space-y-1.5 text-small not-italic text-night-muted">
             <p>Physical therapy in {BUSINESS.city}, {BUSINESS.regionName}</p>
             <p>
               <a href={`tel:${BUSINESS.phone.replace(/-/g, '')}`} className={`${linkCls} tabular`}>
@@ -56,7 +56,7 @@ export default function SiteFooter() {
       </div>
       <div className="border-t border-white/10">
         <p className="mx-auto max-w-page px-5 py-6 text-small text-night-muted sm:px-8">
-          &copy; {new Date().getFullYear()} {SITE_NAME}
+          &copy; {new Date().getFullYear()} {LEGAL_NAME}
         </p>
       </div>
     </footer>
