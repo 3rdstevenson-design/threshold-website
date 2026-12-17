@@ -6,6 +6,8 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 This repository contains two things: a **Next.js marketing website** for Threshold Health & Performance, and a **brand identity asset library** (logos, social kit, stationery).
 
+**No Threshold name or logo on the site (Lars, 2026-12-17).** The brand is on hold and the site carries Lars's own name: `lib/site.ts` has `SITE_NAME` ("Dr. Lars Stevenson"), `PRACTICE_NAME` (the Google Business Profile name) and `LEGAL_NAME` ("Dr. Lars Health Consulting Inc.", for legal pages, the copyright line and mailing addresses). `scripts/check-practice-name.mjs` runs before and after every build and fails it if the name comes back. The share card and icons come from `scripts/render-brand-images.mjs`. The `Logos/` library below is kept but no longer used on the site.
+
 ## Commands
 
 ```bash

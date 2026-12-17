@@ -1,4 +1,4 @@
-import { SITE_URL, SITE_NAME, SITE_DESCRIPTION, FOUNDER, BUSINESS, SAME_AS, CONDITIONS } from '@/lib/site'
+import { SITE_URL, SITE_NAME, PRACTICE_NAME, LEGAL_NAME, SITE_DESCRIPTION, FOUNDER, BUSINESS, SAME_AS, CONDITIONS } from '@/lib/site'
 
 // Site-wide JSON-LD. MedicalBusiness is the local-business entity (service
 // area, phone, Instagram via sameAs); Person makes Dr. Stevenson the
@@ -29,10 +29,11 @@ export default function StructuredData() {
       {
         '@type': ['MedicalBusiness', 'PhysicalTherapy'],
         '@id': businessId,
-        name: SITE_NAME,
+        // The Google Business Profile's name; no logo since the Threshold mark came off (Lars, 2026-12-17).
+        name: PRACTICE_NAME,
+        legalName: LEGAL_NAME,
         description: SITE_DESCRIPTION,
         url: SITE_URL,
-        logo: `${SITE_URL}/logo-dark.svg`,
         image: `${SITE_URL}/lars-about-new.png`,
         telephone: BUSINESS.phone,
         email: BUSINESS.email,

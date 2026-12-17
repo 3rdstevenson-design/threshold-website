@@ -3,7 +3,7 @@ import Image from 'next/image'
 import Link from 'next/link'
 import { pageMeta } from '@/lib/metadata'
 import { BOOKING_URL } from '@/lib/booking'
-import { DISCOVERY_CALL } from '@/lib/site'
+import { DISCOVERY_CALL, SITE_NAME } from '@/lib/site'
 import SiteHeader from '@/components/SiteHeader'
 import SiteFooter from '@/components/SiteFooter'
 import Faq from '@/components/Faq'
@@ -16,7 +16,7 @@ import Faq from '@/components/Faq'
 
 export const metadata: Metadata = {
   ...pageMeta({
-    fullTitle: 'Online Strength Coaching After Rehab | Threshold Health & Performance',
+    fullTitle: `Online Strength Coaching After Rehab | ${SITE_NAME}`,
     description:
       'Online strength coaching for athletes and active adults after rehab: a plan built around you, coaching in the app, and a call when you need one.',
     path: '/online-coaching',

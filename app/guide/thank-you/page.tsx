@@ -1,14 +1,14 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import { BOOKING_URL } from '@/lib/booking'
-import { BUSINESS, DISCOVERY_CALL } from '@/lib/site'
+import { BUSINESS, DISCOVERY_CALL, SITE_NAME } from '@/lib/site'
 import { GUIDE } from '@/lib/guide-lead'
 import SiteHeader from '@/components/SiteHeader'
 import SiteFooter from '@/components/SiteFooter'
 
 // After a signup. The guide itself arrives by email only (Lars, 2026-11-14), so there's no download here.
 export const metadata: Metadata = {
-  title: { absolute: 'Check Your Email | Threshold Health & Performance' },
+  title: { absolute: `Check Your Email | ${SITE_NAME}` },
   // A thank-you page has nothing to offer search: keep it out of the index.
   robots: { index: false, follow: true },
 }

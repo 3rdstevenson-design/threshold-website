@@ -1,22 +1,23 @@
 import type { Metadata } from 'next'
 import { pageMeta } from '@/lib/metadata'
+import { SITE_NAME } from '@/lib/site'
 
 export const metadata: Metadata = {
-  title: { absolute: 'Terms & Conditions | Threshold Health & Performance' },
+  title: { absolute: `Terms & Conditions | ${SITE_NAME}` },
   ...pageMeta({
-    fullTitle: 'Terms & Conditions | Threshold Health & Performance',
-    description: 'The terms and conditions governing use of larsstevenson.com and Threshold Health & Performance services.',
+    fullTitle: `Terms & Conditions | ${SITE_NAME}`,
+    description: 'The terms and conditions governing use of larsstevenson.com and the services of Dr. Lars Health Consulting Inc.',
     path: '/terms-and-conditions',
   }),
 }
 
 const BODY_HTML = `<div style="max-width:820px;margin:0 auto;padding:48px 24px;font-family:Nunito Sans,Helvetica,Arial,sans-serif;color:#1a1a2e;line-height:1.6">
 <h1 style="font-family:Cormorant Garamond,Georgia,serif;font-size:2.4rem;color:#7002AB">Terms &amp; Conditions</h1>
-<p>Effective date: November 15, 2026</p>
+<p>Effective date: December 17, 2026</p>
 <h2>1. Acceptance of Terms</h2>
-<p>These Terms &amp; Conditions ("Terms") govern your access to and use of larsstevenson.com (the "Site") and the services provided by Threshold Health &amp; Performance, operated by Dr. Lars Health Consulting Inc. ("Threshold," "we," "us," or "our"). By accessing the Site, communicating with us, or using our services, you agree to these Terms. If you do not agree, do not use the Site or our services.</p>
+<p>These Terms &amp; Conditions ("Terms") govern your access to and use of larsstevenson.com (the "Site") and the services provided by Dr. Lars Health Consulting Inc. ("we," "us," or "our"). By accessing the Site, communicating with us, or using our services, you agree to these Terms. If you do not agree, do not use the Site or our services.</p>
 <h2>2. Services Offered</h2>
-<p>Threshold provides premium physical therapy, remote coaching, performance consulting, strength and conditioning guidance, mobility and recovery programming, and educational content. Specific services, deliverables, scheduling, and fees are described at the time of engagement. We may modify, add, or discontinue services at our discretion.</p>
+<p>We provide premium physical therapy, remote coaching, performance consulting, strength and conditioning guidance, mobility and recovery programming, and educational content. Specific services, deliverables, scheduling, and fees are described at the time of engagement. We may modify, add, or discontinue services at our discretion.</p>
 <h2>3. No Medical Emergency</h2>
 <p>Our services and communications are not intended for medical emergencies. If you are experiencing a medical emergency, call 911 or seek immediate care from the nearest emergency facility. Do not rely on the Site, text messages, email, or any delayed communication channel for urgent medical needs.</p>
 <h2>4. Educational Information Versus Individualized Care</h2>
@@ -30,11 +31,11 @@ const BODY_HTML = `<div style="max-width:820px;margin:0 auto;padding:48px 24px;f
 <h2>8. Refund Policy Framework</h2>
 <p>Refund eligibility depends on the service purchased and the terms presented at the time of purchase. Unless a specific refund term states otherwise, completed services and sessions are non-refundable, and prepaid or package services may be subject to the cancellation and refund terms disclosed at enrollment. Any approved refunds are issued to the original payment method.</p>
 <h2>9. Intellectual Property</h2>
-<p>The Site and its content, including text, graphics, logos, videos, programs, protocols, and educational materials, are owned by or licensed to Threshold and are protected by intellectual property laws. You may not copy, reproduce, distribute, publish, or create derivative works from our materials without our prior written permission. Programming and materials provided to you are for your personal use only.</p>
+<p>The Site and its content, including text, graphics, logos, videos, programs, protocols, and educational materials, are owned by or licensed to Dr. Lars Health Consulting Inc. and are protected by intellectual property laws. You may not copy, reproduce, distribute, publish, or create derivative works from our materials without our prior written permission. Programming and materials provided to you are for your personal use only.</p>
 <h2>10. Website Use Restrictions</h2>
 <p>You agree not to use the Site to violate any law, infringe the rights of others, transmit harmful code, attempt to gain unauthorized access, scrape or harvest data, or interfere with the operation or security of the Site.</p>
 <h2>11. Limitation of Liability</h2>
-<p>To the fullest extent permitted by law, Threshold and its owners, officers, employees, and agents will not be liable for any indirect, incidental, special, consequential, or punitive damages, or for lost profits or revenues, arising out of or relating to your use of the Site or services, even if advised of the possibility of such damages. Our aggregate liability for any claim relating to the services will not exceed the amount you paid for the specific service giving rise to the claim.</p>
+<p>To the fullest extent permitted by law, Dr. Lars Health Consulting Inc. and its owners, officers, employees, and agents will not be liable for any indirect, incidental, special, consequential, or punitive damages, or for lost profits or revenues, arising out of or relating to your use of the Site or services, even if advised of the possibility of such damages. Our aggregate liability for any claim relating to the services will not exceed the amount you paid for the specific service giving rise to the claim.</p>
 <h2>12. Assumption of Risk</h2>
 <p>Physical therapy, exercise, strength and conditioning, and performance activities involve inherent risks, including the risk of injury. By participating, you acknowledge and voluntarily assume these risks. You represent that you are physically able to participate, agree to follow safety guidance, and agree to stop and seek medical attention if you experience pain or symptoms that feel wrong. This Section does not limit any rights that cannot be waived under applicable law.</p>
 <h2>13. Third-Party Software and Platforms</h2>
@@ -46,13 +47,13 @@ const BODY_HTML = `<div style="max-width:820px;margin:0 auto;padding:48px 24px;f
 <p>- Consent is not a condition of purchase. You are not required to agree to receive marketing texts to buy any product or service. - Message frequency varies based on your interactions with us. - Message and data rates may apply according to your mobile carrier's plan. - Reply STOP to opt out of text messages at any time. - Reply HELP for assistance, or contact us at dr.lars@thresholdhp.com. - Carriers are not liable for delayed or undelivered messages.</p>
 <p>Full details are in our SMS Communications and Consent Policy.</p>
 <h2>16. Arbitration and Governing Law</h2>
-<p>These Terms are governed by the laws of the Commonwealth of Virginia, without regard to its conflict-of-laws principles. Except where prohibited by law, any dispute arising out of or relating to these Terms or our services will be resolved through binding arbitration on an individual basis, and you and Threshold waive the right to participate in a class action. Either party may seek relief in a small-claims court for qualifying claims.</p>
+<p>These Terms are governed by the laws of the Commonwealth of Virginia, without regard to its conflict-of-laws principles. Except where prohibited by law, any dispute arising out of or relating to these Terms or our services will be resolved through binding arbitration on an individual basis, and you and Dr. Lars Health Consulting Inc. waive the right to participate in a class action. Either party may seek relief in a small-claims court for qualifying claims.</p>
 <h2>17. Jurisdiction</h2>
 <p>To the extent any dispute is not subject to arbitration, you agree to the exclusive jurisdiction of the state and federal courts located in the Commonwealth of Virginia.</p>
 <h2>18. Modification of Terms</h2>
 <p>We may revise these Terms from time to time. The "Effective date" above indicates the most recent revision. Your continued use of the Site or services after changes become effective constitutes acceptance of the revised Terms.</p>
 <h2>19. Contact Information</h2>
-<p>Dr. Lars Health Consulting Inc. (DBA Threshold Health &amp; Performance) 1908 Reston Metro Plaza, Reston, Virginia 20190, United States Email: dr.lars@thresholdhp.com Website: https://www.thresholdhp.com</p>
+<p>Dr. Lars Health Consulting Inc., 1908 Reston Metro Plaza, Reston, Virginia 20190, United States Email: dr.lars@thresholdhp.com Website: https://www.larsstevenson.com</p>
 </div>`
 
 export default function TermsAndConditionsPage() {

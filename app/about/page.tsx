@@ -118,7 +118,7 @@ export default function AboutPage() {
         <section>
           <div className="mx-auto grid max-w-page gap-12 px-5 py-24 sm:px-8 md:grid-cols-12 md:gap-8 md:py-32">
             <div className="md:order-2 md:col-span-6 md:col-start-7">
-              <h2 className={h2}>Why I opened Threshold</h2>
+              <h2 className={h2}>Why I opened my practice</h2>
               <div className={`mt-6 ${prose}`}>
                 <p>
                   I kept seeing people discharged once the pain went down, before they were back to the sport or the
@@ -126,7 +126,7 @@ export default function AboutPage() {
                   of them.
                 </p>
                 <p>
-                  Threshold holds the whole arc in one place: rehab, strength, and the return to what you love, with
+                  My practice holds the whole arc in one place: rehab, strength, and the return to what you love, with
                   one person who knows your full history. You never re-explain yourself to a new provider. Every
                   session is with me.
                 </p>

@@ -1,5 +1,6 @@
 import type { Metadata } from 'next'
 import { pageMeta } from '@/lib/metadata'
+import { SITE_NAME } from '@/lib/site'
 import { HANDOFF_BOOKING_PAGE } from '@/lib/booking'
 import SchedulerBooking from '@/components/SchedulerBooking'
 import { BookingNav, SectionLabel } from '@/components/BookingChrome'
@@ -13,7 +14,7 @@ import SiteFooter from '@/components/SiteFooter'
 export const metadata: Metadata = {
   title: 'The Handoff',
   ...pageMeta({
-    fullTitle: 'The Handoff | Threshold Health & Performance',
+    fullTitle: `The Handoff | ${SITE_NAME}`,
     description:
       'Doctors on getting hurt, getting back, and staying in the game. A 20 to 30 minute interview with Dr. Lars Stevenson, PT, DPT.',
     path: '/handoff',

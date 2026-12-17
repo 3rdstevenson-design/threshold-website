@@ -1,5 +1,6 @@
 import type { Metadata } from 'next'
 import { pageMeta } from '@/lib/metadata'
+import { SITE_NAME } from '@/lib/site'
 import { INTRO_CALL_BOOKING_PAGE } from '@/lib/booking'
 import SiteFooter from '@/components/SiteFooter'
 import SchedulerBooking from '@/components/SchedulerBooking'
@@ -12,7 +13,7 @@ import { BookingNav, SectionLabel } from '@/components/BookingChrome'
 export const metadata: Metadata = {
   title: 'Intro Call',
   ...pageMeta({
-    fullTitle: 'Intro Call | Threshold Health & Performance',
+    fullTitle: `Intro Call | ${SITE_NAME}`,
     description: 'Book a 30-minute intro call on Zoom with Dr. Lars Stevenson, PT, DPT.',
     path: '/intro-call',
   }),
