@@ -3,7 +3,8 @@
 //   node scripts/check-practice-name.mjs           before the build: pages, components and data files, comments ignored
 //   node scripts/check-practice-name.mjs --built   after the build: every prerendered page, everything a visitor sees
 // Either run fails the build if the name comes back. Still allowed: the old domain thresholdhp.com (the dr.lars@ address
-// until it moves, the forwarding host, the unsubscribe key string), Tailwind's threshold-purple colour class, the
+// until it moves, the forwarding host, the unsubscribe key string), Vercel's preview address for the threshold-website
+// project, Tailwind's threshold-purple colour class, the
 // IntersectionObserver `threshold` option, and the Sheet's real name, "Threshold guide signups", in alerts only Lars sees.
 import { existsSync, readdirSync, readFileSync, statSync } from 'node:fs'
 import { join, relative } from 'node:path'
@@ -29,6 +30,8 @@ const stripComments = (text) =>
 const allowed = (text) =>
   text
     .replace(/thresholdhp\.com/gi, '')
+    // Vercel preview builds point share-card URLs at the project's own address (threshold-website-git-<branch>-….vercel.app).
+    .replace(/threshold-website[\w-]*\.vercel\.app/gi, '')
     .replace(/threshold-purple/g, '')
     .replace(/Threshold guide signups/g, '')
 
